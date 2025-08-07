@@ -3,6 +3,7 @@ using System.Collections.Generic;
 
 namespace EmployeeLayoffCase1
 {
+    //case 1: Employee Layoff based on Vacation Stock and Age
     class Program
     {
         static void Main(string[] args)
